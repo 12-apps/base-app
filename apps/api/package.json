@@ -16,7 +16,7 @@
     "@12-apps/auth": "1.21.0",
     "@base/features": "workspace:*",
     "@hono/node-server": "^1.14.0",
-    "hono": "^4.6.0"
+    "hono": "^4.13.16"
   },
   "devDependencies": {
     "@12-apps/eslint-config": "1.20.0",
